@@ -1,2 +1,2 @@
-# FICF-Net
-FICF-Net: Frequency-guided Intensity-Chromaticity Fusion Network for Low-Light Image Enhancement
+# TCANet
+Thresholded Cross-Attention for Reliable Intensity-Chromaticity Fusion in Low-Light Image Enhancement
